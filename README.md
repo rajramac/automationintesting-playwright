@@ -114,7 +114,6 @@ variables/secrets under **Settings → Secrets and variables → Actions**:
 demo environment's credentials are publicly documented, purely to model the pattern correctly for
 when this points at a real environment with real credentials.
 
-
 ## Design choices and rationale
 
 - **Page Object Model**: locators and page interactions for the admin UI live in `pages/`
@@ -183,7 +182,6 @@ when this points at a real environment with real credentials.
 - **Reporting**: three reporters (list, HTML, JUnit) — JUnit is a standard format a CI step can parse
   into a summary without opening the HTML report; both HTML and raw JUnit are uploaded as CI
   artifacts for deeper inspection.
-
 
 ## Improvements with more time
 
