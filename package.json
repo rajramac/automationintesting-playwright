@@ -1,0 +1,29 @@
+{
+  "name": "automationintesting-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional bonus automation sample for the MoJ Quality Engineer technical exercise (Ref 17993 / 464308). Not required by the brief - included to demonstrate a working Playwright/TypeScript implementation of a few scenarios from Task2_Scenarios.pdf.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "check": "npm run typecheck && npm run lint && npm run format:check",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^24.0.0",
+    "dotenv": "^16.4.5",
+    "eslint": "^9.9.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-playwright": "^2.10.4",
+    "prettier": "^3.3.3",
+    "typescript": "^5.5.0",
+    "typescript-eslint": "^8.0.0"
+  }
+}
